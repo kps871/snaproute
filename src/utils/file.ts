@@ -1,4 +1,4 @@
-import * as FileSystem from 'expo-file-system';
+import * as FileSystem from 'expo-file-system/legacy';
 
 export function getMimeType(uri: string): string {
   const ext = uri.split('.').pop()?.toLowerCase();
@@ -22,9 +22,9 @@ export function getFileName(uri: string): string {
 }
 
 export async function getFileSize(uri: string): Promise<number> {
-  const info = await FileSystem.getInfoAsync(uri, { size: true });
+  const info = await FileSystem.getInfoAsync(uri);
   if (!info.exists) return 0;
-  return 'size' in info ? info.size : 0;
+  return info.size;
 }
 
 export function buildStagingUri(): string {

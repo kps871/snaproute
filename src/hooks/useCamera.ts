@@ -1,6 +1,6 @@
 import { useRef, useState, useCallback } from 'react';
 import { CameraView, CameraType, FlashMode, useCameraPermissions } from 'expo-camera';
-import * as FileSystem from 'expo-file-system';
+import * as FileSystem from 'expo-file-system/legacy';
 
 interface UseCameraReturn {
   cameraRef: React.RefObject<CameraView | null>;

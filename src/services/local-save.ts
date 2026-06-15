@@ -1,5 +1,5 @@
 import * as MediaLibrary from 'expo-media-library';
-import * as FileSystem from 'expo-file-system';
+import * as FileSystem from 'expo-file-system/legacy';
 
 export class PermissionError extends Error {
   constructor(message: string) {
